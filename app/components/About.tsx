@@ -53,8 +53,9 @@ export default function About() {
             >
               <dl className="space-y-4">
                 {[
-                  { label: "対応領域", value: "LINE Bot / 業務自動化 / AI活用ツール / SaaS開発" },
-                  { label: "主な支援先", value: "中小企業・個人事業主・スタートアップ" },
+                  { label: "屋号 / ブランド", value: "Signal Arc（シグナル・アーク）" },
+                  { label: "対応領域", value: "AI導入設計 / 業務自動化 / 生成AI活用 / SaaS開発" },
+                  { label: "主な支援先", value: "中小企業・スタートアップ・医療法人グループ" },
                   { label: "SNS運用", value: "Instagram「埼玉コレクト」18,000フォロワー（チーム運用中）" },
                 ].map((item) => (
                   <div key={item.label} className="flex flex-col sm:flex-row sm:gap-4">
@@ -89,8 +90,9 @@ export default function About() {
               対話を重ねてきたことが、今の仕事の土台になっています。
             </p>
             <p>
-              コロナを機にDXの世界へ転身。以来、中小企業・個人事業主・スタートアップの方々を中心に、
-              LINE Bot・業務自動化システム・AI活用ツールの設計・開発・導入支援を行っています。
+              コロナを機にDXの世界へ転身。以来、屋号「Signal Arc」として、
+              中小企業・スタートアップから医療法人グループまで、
+              AI導入設計・業務自動化・SaaS開発を要件定義から実装・運用まで一貫して手がけています。
             </p>
             <p>
               技術の提案の前に「どこがボトルネックになっているか」を一緒に見つけることを

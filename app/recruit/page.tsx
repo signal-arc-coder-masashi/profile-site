@@ -12,11 +12,11 @@ const skills = [
   },
   {
     category: "フロントエンド / SaaS",
-    items: ["Next.js 15", "React", "TypeScript", "Tailwind CSS", "Supabase", "Stripe"],
+    items: ["Next.js 16", "React", "TypeScript", "Tailwind CSS", "Supabase", "Stripe"],
   },
   {
     category: "バックエンド・自動化",
-    items: ["Google Apps Script", "LINE Bot", "n8n", "Node.js", "GCP（Cloud Run / Cloud Scheduler）", "SaaS間API統合", "Webスクレイピング", "SmartHR / HERP連携"],
+    items: ["Google Apps Script", "LINE Bot", "Slack Bot", "Node.js", "GCP（Cloud Run / Cloud Scheduler）", "SaaS間API統合", "Webスクレイピング", "SmartHR / HERP連携"],
   },
   {
     category: "インフラ・デプロイ",
@@ -55,8 +55,8 @@ const career = [
   },
   {
     period: "2026年〜現在",
-    role: "FUTUREMIND（IT・AI戦略 業務委託）",
-    desc: "採用業務24項目をSlack UIで完結するシステムを設計・実装。HERP・SmartHR・求人ボックス・Airwork・ジョブメドレー・Gmail・Google カレンダーをNode.js/API/スクレイピングで統合。ボタン操作1つで半自動〜全自動を選択できる常時稼働型の自動化基盤を構築し、担当者2名で月100件超の応募者管理を実現。労務承認自動化も並行担当。",
+    role: "医療法人グループ（次世代戦略推進室 AI戦略課／業務委託・実装リード）",
+    desc: "採用業務の自動化を主軸に、AI活用の社内指導・業務DX推進を担当。媒体応募の受付からSmartHR入社登録まで採用フロー全域をSlack Botで統合し、親タスク64本のうち52本を本番稼働（稼働11週・週平均4.7本）。HERP・SmartHR・Jobgram・求人媒体6社・Gmail・GoogleカレンダーをPython/Playwright/Node.js/GASで統合し、月平均約230件（繁忙期300件超）の応募の書類選考をAI採点で全自動化。従来複数名を要した採用オペレーションを実質1名で運用できる規模まで効率化し、採用事務コストを年約250万円削減。労務承認自動化・AI書類採点ボットも並行担当。",
   },
 ];
 
@@ -95,7 +95,7 @@ export default function RecruitPage() {
 
               <p className="text-sm text-slate-500 leading-relaxed mb-10 max-w-md">
                 飲食事業の現場経験と300人超の経営者との対話を土台に、
-                生成AI・業務自動化・SaaS開発を独学で習得。
+                生成AI・業務自動化・SaaS開発を実務を通じて習得。
                 Claude APIを中心としたAI-native開発スタイルで
                 複数のプロダクトを設計・運用しています。
               </p>
@@ -127,7 +127,7 @@ export default function RecruitPage() {
                 <p className="text-xs text-blue-400 font-semibold tracking-wider uppercase mb-3">Status</p>
                 <div className="space-y-3">
                   {[
-                    { label: "希望職種", value: "生成AIエンジニア / AI導入設計コンサルタント" },
+                    { label: "希望職種", value: "AI戦略ディレクター / AI導入設計コンサル / リードAIエンジニア" },
                     { label: "希望勤務地", value: "埼玉・東京（リモート可）" },
                     { label: "就業形態", value: "正社員 / 業務委託" },
                     { label: "開始時期", value: "応相談" },
@@ -143,7 +143,7 @@ export default function RecruitPage() {
               {[
                 { num: "01", label: "AI-native開発", sub: "Claude Code・生成AI設計・RAG構築" },
                 { num: "02", label: "SaaS開発・運用", sub: "Next.js / Supabase / Stripe / Vercel" },
-                { num: "03", label: "業務自動化設計", sub: "7 SaaS統合 / Node.js / Slack Bot / 採用24業務自動化" },
+                { num: "03", label: "業務自動化設計", sub: "7+ SaaS統合 / Slack Bot / 採用52機能を本番稼働" },
                 { num: "04", label: "現場ヒアリング力", sub: "300人超の経営者との対話経験" },
               ].map((item) => (
                 <div
@@ -329,7 +329,7 @@ export default function RecruitPage() {
                 </div>
                 <div className="flex-1">
                   <p className="text-white font-bold text-base mb-1">AIエージェント管理ダッシュボード</p>
-                  <p className="text-slate-400 text-sm">cc-company — 19体のAIエージェントを統括するシステムのステータスレポート</p>
+                  <p className="text-slate-400 text-sm">cc-company — 19種のAIエージェントを統括するシステムのステータスレポート</p>
                 </div>
                 <svg className="w-5 h-5 text-slate-500 group-hover:text-slate-300 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
@@ -416,7 +416,7 @@ export default function RecruitPage() {
           </div>
         </section>
       </main>
-      <Footer />
+      <Footer showRecruitLink={false} />
     </>
   );
 }

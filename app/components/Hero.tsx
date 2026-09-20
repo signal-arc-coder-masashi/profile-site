@@ -26,7 +26,7 @@ export default function Hero() {
         <div>
           {/* Eyebrow */}
           <div className="sec-eyebrow mb-6" style={{ marginBottom: 24 }}>
-            Freelance Engineer
+            AI Consultant / Full-stack AI Engineer
           </div>
 
           <h1
@@ -55,7 +55,7 @@ export default function Hero() {
               marginBottom: "2rem",
             }}
           >
-            業務自動化 ・ AI活用支援
+            AI導入設計 ・ 業務自動化 ・ SaaS開発
           </p>
 
           <div
@@ -77,7 +77,7 @@ export default function Hero() {
               marginBottom: "0.5rem",
             }}
           >
-            事業の現場を知るエンジニアが、
+            AI導入設計から実装・運用定着まで、
           </p>
           <p
             style={{
@@ -88,7 +88,7 @@ export default function Hero() {
               marginBottom: "1.5rem",
             }}
           >
-            業務の詰まりを仕組みで解きます。
+            一気通貫で事業の仕組みをつくります。
           </p>
 
           <p
@@ -100,9 +100,9 @@ export default function Hero() {
               marginBottom: "2.5rem",
             }}
           >
-            飲食業をはじめ様々な現場での事業経験と、
-            300人以上の経営者との対話から生まれた
-            「現場目線の業務自動化・AI活用支援」を提供しています。
+            15年以上の事業経験と300名を超える経営者との対話を土台に、
+            生成AI・業務自動化・SaaS開発を「事業成果」に接続します。
+            屋号「Signal Arc」として、要件定義から実装・運用までを一貫して担います。
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">

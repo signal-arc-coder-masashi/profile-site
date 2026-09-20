@@ -1,5 +1,6 @@
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import Metrics from "./components/Metrics";
 import About from "./components/About";
 import Strengths from "./components/Strengths";
 import Works from "./components/Works";
@@ -12,6 +13,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <Metrics />
         <About />
         <Strengths />
         <Works />

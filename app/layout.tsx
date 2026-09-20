@@ -22,13 +22,13 @@ const cormorant = Cormorant({
 });
 
 export const metadata: Metadata = {
-  title: "KISHINO MASASHI | フリーランスエンジニア / 業務自動化・AI活用支援",
+  title: "KISHINO MASASHI | AI導入設計コンサル / フルスタックAIエンジニア",
   description:
-    "事業の現場を知るエンジニアが、業務の詰まりを仕組みで解きます。LINE Bot・業務自動化・AI活用ツールの設計・開発・導入支援。",
+    "事業の現場を知る設計者が、AI導入設計から実装・運用定着までを一気通貫で。生成AI活用・業務自動化・SaaS開発を、要件定義から成果まで伴走します。",
   openGraph: {
-    title: "KISHINO MASASHI | 業務自動化・AI活用支援",
+    title: "KISHINO MASASHI | AI導入設計コンサル / フルスタックAIエンジニア",
     description:
-      "事業の現場を知るエンジニアが、業務の詰まりを仕組みで解きます。",
+      "AI導入設計から実装・運用定着まで、一気通貫で事業の仕組みをつくります。",
     type: "website",
   },
 };

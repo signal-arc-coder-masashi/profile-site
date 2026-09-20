@@ -54,11 +54,44 @@ const works = [
   {
     id: "futuremind-recruit",
     category: "業務自動化システム",
-    title: "採用業務自動化（FUTUREMIND）",
+    title: "採用業務自動化（医療法人グループ）",
     description:
-      "HERP・SmartHR・求人ボックス・Airwork・ジョブメドレー・Gmail・Google カレンダーをNode.js/API/スクレイピングで統合。Slack UIのボタン操作1つで採用24業務が半自動〜全自動で完結する常時稼働型システムを構築。",
-    tags: ["Node.js", "Slack Bot", "HERP", "SmartHR", "API統合", "業務自動化"],
+      "HERP・SmartHR・Jobgram・求人媒体6社・Gmail・Google カレンダーをPython/Playwright/Node.js/GASで統合。応募受付から書類選考・面接調整・入社手続きまで、本番52機能を11週で構築。月平均230件の応募の書類選考を全自動化し、採用オペレーションを実質1名で運用できる規模まで効率化。採用事務コストを年約250万円削減。",
+    tags: ["Python", "Playwright", "Slack Bot", "AI書類採点", "7+SaaS統合", "耐障害設計"],
     status: "client" as const,
+    demoUrl: "",
+    images: [] as string[],
+  },
+  {
+    id: "ga4-report",
+    category: "データ分析 / レポート自動化",
+    title: "GA4月次レポート完全自動化",
+    description:
+      "建築設計事務所向け（月額契約）に、GA4のデータ抽出からファネル分析・帳票・スライド・説明カンペの自動生成・共有ページ配信までを一気通貫で無人化。毎月定刻に自動実行され、担当者の作業ゼロで月次レポートが顧客へ届く常時稼働型の仕組み。Claude Code＋MCP構成。",
+    tags: ["GA4 API", "Python", "Claude Code / MCP", "定時自動実行"],
+    status: "live" as const,
+    demoUrl: "",
+    images: [] as string[],
+  },
+  {
+    id: "business-dx-suite",
+    category: "業務DX / LINE Bot",
+    title: "中小企業向け 業務DX一式",
+    description:
+      "問い合わせLP・LINE公式アカウント・スプレッドシート・提案書生成をひとつの流れに統合。見込み顧客の獲得から一次対応・提案書作成までを自動でつなぎ、社内PC常駐で常時稼働する業務DXパッケージとして提供。",
+    tags: ["LINE Bot", "Claude API", "GAS", "業務自動化"],
+    status: "live" as const,
+    demoUrl: "",
+    images: [] as string[],
+  },
+  {
+    id: "gbp-content",
+    category: "コンテンツ自動生成",
+    title: "店舗向け GBPコンテンツ自動生成",
+    description:
+      "歯科クリニック向けに、Googleビジネスプロフィールの月次投稿を自動生成。背景画像の生成からテキスト合成・投稿文作成までを一気通貫で行い、集客に必要な情報発信を毎月安定して継続できる仕組みを整備。",
+    tags: ["画像生成AI", "PIL合成", "GBP", "コンテンツ自動化"],
+    status: "live" as const,
     demoUrl: "",
     images: [] as string[],
   },
@@ -80,7 +113,7 @@ const works = [
     title: "MATOIシステム",
     description:
       "思想・判断・現場知見をObsidianで蓄積し、AIが自動でnote記事・YouTube Shorts台本に展開する統合プラットフォーム。ワークフロー監視・AI生成・設定管理を一画面で完結。",
-    tags: ["Next.js", "AI", "Dify", "n8n", "自動化"],
+    tags: ["Next.js", "AI", "Dify", "ワークフロー自動化"],
     status: "private" as const,
     demoUrl: "",
     images: [

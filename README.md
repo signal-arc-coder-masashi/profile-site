@@ -11,6 +11,12 @@
 
 ## 変更履歴
 
+### 2026-09-20
+- **変更ファイル**: `app/layout.tsx`, `app/components/Hero.tsx`, `app/components/Metrics.tsx`(新規), `app/page.tsx`, `app/components/Strengths.tsx`, `app/components/Works.tsx`, `app/components/About.tsx`, `app/components/Footer.tsx`, `app/recruit/page.tsx`
+- **内容**: 年収900〜1200万レンジ向けにポジショニングを格上げ。肩書きを「フリーランスエンジニア」→「AI導入設計コンサル / フルスタックAIエンジニア」に変更。Hero直下に実績サマリー数字帯（Metrics）を新設し、職務経歴書マスターの実数値（52機能本番稼働・月230件書類選考自動化・年250万円削減・実質1名運用・会社経営15年）を反映。WorksにGA4月次自動化・業務DX一式・GBPコンテンツ自動生成（すべて業種カテゴリで抽象化）を追加、採用自動化はマスター実数値へ更新。Strengthsをシニア語彙（課題診断/設計・実装/運用設計）へ。AboutにSignal Arcブランド行を追加。Footerに/recruitクロスリンク（recruit側は非表示）。recruit技術スタック更新（n8n除去・Next.js 16化）・希望職種を上位ポジション寄りに変更。
+- **機密配慮**: クライアント名は業種カテゴリで抽象化（FUTUREMIND→医療法人グループ、田口→建築設計事務所、うさぎ歯科→歯科クリニック）。議員関連の実績は掲載見送り。
+- **理由**: コンサル案件獲得とIT転職（AI戦略ディレクター等）の二用途で、成果の「規模」と実数値を第一印象に出し、実装請負の相場観から脱するため
+
 ### 2026-06-28
 - **変更ファイル**: `app/globals.css`, `app/layout.tsx`, `app/components/Header.tsx`, `app/components/Hero.tsx`, `app/components/About.tsx`, `app/components/Strengths.tsx`, `app/components/Works.tsx`, `app/components/Contact.tsx`, `app/components/Footer.tsx`
 - **内容**: Signal Arc デザインシステム（#F2F8FE ライトベース）を全面適用。フォントを Noto Sans JP 900 + IBM Plex Mono + Cormorant 3体制に変更。Works セクションを勤怠承認DX・DBログインOTP化DX を Featured 最上位に再構成。Header nav に DX 2案件の外部リンクを追加。Contact を brand グラデーション CTA に変更。
