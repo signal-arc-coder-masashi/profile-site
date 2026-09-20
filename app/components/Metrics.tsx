@@ -8,6 +8,7 @@ const metrics = [
   { value: "250", unit: "万円/年", label: "採用事務コスト削減" },
   { value: "1", unit: "名", label: "実質1名で採用運用" },
   { value: "15", unit: "年", label: "会社経営（代表取締役）" },
+  { value: "4", unit: "業種+", label: "横断の自動化実績" },
 ];
 
 export default function Metrics() {
@@ -68,9 +69,14 @@ export default function Metrics() {
       </div>
 
       <style>{`
-        @media (min-width: 768px) {
+        @media (min-width: 640px) {
           .metrics-grid {
-            grid-template-columns: repeat(5, 1fr) !important;
+            grid-template-columns: repeat(3, 1fr) !important;
+          }
+        }
+        @media (min-width: 900px) {
+          .metrics-grid {
+            grid-template-columns: repeat(6, 1fr) !important;
           }
         }
       `}</style>

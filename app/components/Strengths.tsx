@@ -19,6 +19,12 @@ const strengths = [
     body: "Instagram「埼玉コレクト」（18,000フォロワー）をチームで運用してきた経験から、導入して終わりにせず、現場が使い続けられる仕組みとして設計します。",
     tags: ["運用設計", "チーム運営", "継続改善"],
   },
+  {
+    number: "04",
+    title: "AI活用の社内内製化を推進",
+    body: "各部署の依頼を代行するのではなく、依頼者自身が要件を言語化できるよう指導。プロンプト作成アプリを整備し、現場が自走でAIを使いこなせる状態をつくります。属人化を排し、組織全体のAI活用レベルを引き上げます。",
+    tags: ["社内内製化", "人材育成", "プロンプト設計"],
+  },
 ];
 
 export default function Strengths() {
@@ -59,7 +65,7 @@ export default function Strengths() {
           トータルな支援が特長です。
         </p>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 gap-6">
           {strengths.map((s) => (
             <div
               key={s.number}

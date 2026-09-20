@@ -11,6 +11,11 @@
 
 ## 変更履歴
 
+### 2026-09-20（追補）
+- **変更ファイル**: `app/components/Strengths.tsx`, `app/components/Metrics.tsx`
+- **内容**: Strengthsに4本目「AI活用の社内内製化を推進」（言語化指導＋プロンプト作成アプリで現場を自走させるenablement）を追加し2×2グリッド化。Metricsに「4業種+ 横断の自動化実績」タイルを追加し6列対応に変更。
+- **理由**: 組織enablement・横展開の実態を可視化し、1200万レンジ（AI戦略ディレクター）の評価軸を満たすため
+
 ### 2026-09-20
 - **変更ファイル**: `app/layout.tsx`, `app/components/Hero.tsx`, `app/components/Metrics.tsx`(新規), `app/page.tsx`, `app/components/Strengths.tsx`, `app/components/Works.tsx`, `app/components/About.tsx`, `app/components/Footer.tsx`, `app/recruit/page.tsx`
 - **内容**: 年収900〜1200万レンジ向けにポジショニングを格上げ。肩書きを「フリーランスエンジニア」→「AI導入設計コンサル / フルスタックAIエンジニア」に変更。Hero直下に実績サマリー数字帯（Metrics）を新設し、職務経歴書マスターの実数値（52機能本番稼働・月230件書類選考自動化・年250万円削減・実質1名運用・会社経営15年）を反映。WorksにGA4月次自動化・業務DX一式・GBPコンテンツ自動生成（すべて業種カテゴリで抽象化）を追加、採用自動化はマスター実数値へ更新。Strengthsをシニア語彙（課題診断/設計・実装/運用設計）へ。AboutにSignal Arcブランド行を追加。Footerに/recruitクロスリンク（recruit側は非表示）。recruit技術スタック更新（n8n除去・Next.js 16化）・希望職種を上位ポジション寄りに変更。
