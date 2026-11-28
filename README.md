@@ -11,6 +11,11 @@
 
 ## 変更履歴
 
+### 2026-11-29（デザイン刷新）
+- **変更ファイル**: `app/globals.css`, `app/page.tsx`, `app/components/Hero.tsx`, `app/components/Metrics.tsx`, `app/components/FeaturedCases.tsx`（新規）, `app/components/PhraseBreak.tsx`（新規）, `app/components/Works.tsx`, `app/components/Strengths.tsx`, `public/images/sa/*`, `DESIGN_SPEC.md`
+- **内容**: TCDテーマDEMO（VALUE/Beyond）の構造原則を参考に、1120px・12カラム・縦112pxのリズムへ統一。ヒーロー右に生成画像、下端に数値カードを重ねる形へ。主要事例4件を左右交互ブロック（実物スクショ＋課題/施策/成果）で新設し、一覧の重複を整理。暗い数値帯を廃止。文節改行エンジンを全体適用。実績カードに生成サムネを追加し行の高さをそろえた。
+- **理由**: 文字中心で単調だった構成を、横と縦のバランスが取れた読みやすい構成へ引き上げるため
+
 ### 2026-11-29
 - **変更ファイル**: `app/components/Metrics.tsx`, `app/components/Works.tsx`, `app/recruit/page.tsx`
 - **内容**: 実績数値を社内GitHub実測（123リポジトリ・本体約34万行・自動テスト約1.2万件）と管理表の最新値（採用の子タスク257件中243件完了・連絡2,796件自動送信・結論まで中央値0.2日）へ更新。/recruit の職歴を正社員・次世代戦略推進室 課長補佐（2026-10-01昇格）に更新。

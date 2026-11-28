@@ -3,7 +3,7 @@
 export default function Hero() {
   return (
     <section
-      className="relative min-h-screen flex items-center overflow-hidden"
+      className="relative flex items-center overflow-hidden"
       style={{
         background: `
           radial-gradient(900px 500px at 80% -5%, rgba(22,102,190,.09), transparent 60%),
@@ -21,9 +21,9 @@ export default function Hero() {
         }}
       />
 
-      <div className="relative max-w-6xl mx-auto px-6 py-20 md:py-32 grid md:grid-cols-2 gap-10 md:gap-16 items-center w-full">
+      <div className="relative sa-wrap pt-28 pb-32 md:pt-36 md:pb-44 grid md:grid-cols-12 gap-12 md:gap-8 items-center w-full">
         {/* Left: テキスト */}
-        <div>
+        <div className="md:col-span-7">
           {/* Eyebrow */}
           <div className="sec-eyebrow mb-6" style={{ marginBottom: 24 }}>
             AI Consultant / Full-stack AI Engineer
@@ -164,136 +164,55 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Right: DX 実績カード */}
-        <div className="hidden md:flex flex-col gap-4">
-          {[
-            {
-              tag: "DX実績 #01",
-              label: "勤怠承認DX",
-              sub: "Slack Bot × 勤怠承認自動化",
-              desc: "申請〜承認〜差戻しをSlack上で完結。人事工数を大幅削減。",
-              href: "https://signal-arc-lp.vercel.app/slack-bot.html",
-              accent: "var(--brand)",
-              accentS: "var(--brand-s)",
-              accentL: "var(--brand-l)",
-            },
-            {
-              tag: "DX実績 #02",
-              label: "DBログインOTP化DX",
-              sub: "セキュリティ強化 × DB認証刷新",
-              desc: "共有PWから個人OTPへ。インシデントリスクを排除しコンプライアンス対応。",
-              href: "https://slide-tools.vercel.app/outputs/shared-pw-to-individual-lp/",
-              accent: "var(--teal)",
-              accentS: "var(--teal-s)",
-              accentL: "var(--teal-l)",
-            },
-          ].map((item) => (
-            <a
-              key={item.label}
-              href={item.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                display: "block",
-                background: "var(--surface)",
-                border: "1px solid var(--brand-l)",
-                borderRadius: 14,
-                overflow: "hidden",
-                textDecoration: "none",
-                boxShadow: "var(--shadow)",
-                transition: "transform .2s, box-shadow .2s",
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.transform = "translateY(-2px)";
-                e.currentTarget.style.boxShadow = "var(--shadow-lift)";
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.transform = "none";
-                e.currentTarget.style.boxShadow = "var(--shadow)";
-              }}
-            >
-              {/* Top bar */}
-              <div style={{ height: 3, background: `linear-gradient(90deg, ${item.accent}, var(--brand-b))` }} />
-              <div style={{ padding: "18px 22px" }}>
-                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 10 }}>
-                  <span
-                    style={{
-                      fontFamily: "var(--mono)",
-                      fontSize: ".52rem",
-                      letterSpacing: ".18em",
-                      textTransform: "uppercase",
-                      color: item.accent,
-                    }}
-                  >
-                    {item.tag}
-                  </span>
-                  <svg style={{ width: 13, height: 13, color: "var(--subtle)", flexShrink: 0 }} fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                  </svg>
-                </div>
-                <p style={{ fontSize: ".7rem", color: "var(--subtle)", marginBottom: 4, letterSpacing: ".02em" }}>
-                  {item.sub}
-                </p>
-                <p style={{ fontSize: ".95rem", fontFamily: "var(--jp)", fontWeight: 900, color: "var(--ink)", marginBottom: 8, letterSpacing: "-.01em" }}>
-                  {item.label}
-                </p>
-                <p style={{ fontSize: ".76rem", color: "var(--muted)", lineHeight: 1.7 }}>
-                  {item.desc}
-                </p>
-              </div>
-            </a>
-          ))}
-
-          {/* Signal Craft mini */}
+        {/* Right: ビジュアル（生成画像）＋ Signal Craft 案内 */}
+        <div className="relative md:col-span-5">
+          <div
+            style={{
+              borderRadius: 24,
+              overflow: "hidden",
+              border: "1px solid var(--brand-l)",
+              boxShadow: "var(--shadow-lift)",
+              background: "var(--surface)",
+            }}
+          >
+            <img
+              src="/images/sa/hero_pf.webp"
+              alt="ノートPCのダッシュボードから業務の流れがつながっていく様子を表したイメージ"
+              width={1536}
+              height={1024}
+              style={{ display: "block", width: "100%", height: "auto" }}
+              fetchPriority="high"
+            />
+          </div>
           <a
             href="https://www.signal-craft.net"
             target="_blank"
             rel="noopener noreferrer"
+            className="sa-float"
             style={{
+              position: "absolute",
+              bottom: -24,
               display: "flex",
               alignItems: "center",
-              gap: 14,
-              background: "var(--ink)",
+              gap: 12,
+              background: "var(--surface)",
+              border: "1px solid var(--brand-l)",
               borderRadius: 14,
-              padding: "16px 20px",
+              padding: "14px 18px",
+              boxShadow: "var(--shadow-lift)",
               textDecoration: "none",
-              transition: "transform .2s",
+              maxWidth: 300,
             }}
-            onMouseEnter={(e) => (e.currentTarget.style.transform = "translateY(-1px)")}
-            onMouseLeave={(e) => (e.currentTarget.style.transform = "none")}
           >
-            <div style={{ flex: 1 }}>
-              <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 2 }}>
-                <p style={{ fontSize: ".88rem", fontWeight: 700, color: "#fff" }}>Signal Craft</p>
-                <span style={{ fontFamily: "var(--mono)", fontSize: ".52rem", letterSpacing: ".1em", background: "var(--brand-s)", color: "var(--brand)", border: "1px solid var(--brand-l)", padding: "1px 7px", borderRadius: 999 }}>
-                  自社SaaS
-                </span>
-              </div>
-              <p style={{ fontSize: ".72rem", color: "var(--subtle)" }}>AIがあなたの声を学ぶコンテンツ生成</p>
-            </div>
-            <svg style={{ width: 14, height: 14, color: "var(--muted)", flexShrink: 0 }} fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-            </svg>
+            <span style={{ width: 10, height: 10, borderRadius: 999, background: "var(--teal)", boxShadow: "0 0 0 4px var(--teal-s)", flexShrink: 0 }} />
+            <span>
+              <span style={{ display: "block", fontSize: ".85rem", fontWeight: 900, color: "var(--ink)" }}>Signal Craft（自社SaaS）</span>
+              <span style={{ display: "block", fontSize: ".72rem", color: "var(--muted)", marginTop: 2 }}>AIがあなたの声を学ぶコンテンツ生成</span>
+            </span>
           </a>
         </div>
       </div>
 
-      {/* Scroll indicator */}
-      <div
-        className="hidden md:flex absolute bottom-10 left-1/2 -translate-x-1/2 flex-col items-center gap-2"
-        style={{ color: "var(--subtle)" }}
-      >
-        <span style={{ fontFamily: "var(--mono)", fontSize: ".5rem", letterSpacing: ".24em", textTransform: "uppercase" }}>
-          Scroll
-        </span>
-        <div
-          style={{
-            width: 1,
-            height: 48,
-            background: "linear-gradient(to bottom, var(--brand-l), transparent)",
-          }}
-        />
-      </div>
     </section>
   );
 }

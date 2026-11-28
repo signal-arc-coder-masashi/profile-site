@@ -7,10 +7,10 @@ export default function About() {
       style={{
         background: "var(--surface)",
         borderTop: "1px solid var(--brand-l)",
-        padding: "88px 0",
+        padding: "clamp(72px, 9vw, 112px) 0",
       }}
     >
-      <div className="max-w-6xl mx-auto px-6">
+      <div className="sa-wrap">
         <div className="sec-eyebrow">About</div>
 
         <div className="grid md:grid-cols-2 gap-10 md:gap-16 items-start">

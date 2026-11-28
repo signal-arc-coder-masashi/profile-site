@@ -3,9 +3,11 @@ import Hero from "./components/Hero";
 import Metrics from "./components/Metrics";
 import About from "./components/About";
 import Strengths from "./components/Strengths";
+import FeaturedCases from "./components/FeaturedCases";
 import Works from "./components/Works";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import PhraseBreak from "./components/PhraseBreak";
 
 export default function Home() {
   return (
@@ -15,11 +17,13 @@ export default function Home() {
         <Hero />
         <Metrics />
         <About />
+        <FeaturedCases />
         <Strengths />
         <Works />
         <Contact />
       </main>
       <Footer />
+      <PhraseBreak />
     </>
   );
 }

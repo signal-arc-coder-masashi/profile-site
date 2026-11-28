@@ -32,7 +32,7 @@ export default function Header() {
         boxShadow: scrolled ? "0 1px 12px rgba(10,30,60,.06)" : "none",
       }}
     >
-      <div className="max-w-6xl mx-auto px-6 h-full flex items-center justify-between">
+      <div className="sa-wrap h-full flex items-center justify-between">
         {/* Brand logo — Cormorant */}
         <a
           href="#"

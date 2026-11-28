@@ -1,38 +1,6 @@
 "use client";
 import ImageSlider from "./ImageSlider";
 
-/* ─── DX Featured 2件 ─────────────────────────────── */
-const dxFeatured = [
-  {
-    id: "slack-approval",
-    eyebrow: "DX実績 #01",
-    category: "Slack Bot × 勤怠承認自動化",
-    title: "勤怠承認DX",
-    description:
-      "Slack 上のボタン操作だけで勤怠申請から承認・差戻しが完結。承認経路の自動ルーティング・エラー検知・一覧ダッシュボードまでをワンシステムで提供し、人事担当者の月次工数を大幅に削減した業務自動化DX。",
-    tags: ["Slack Bot", "Node.js", "勤怠管理API", "承認フロー自動化"],
-    url: "https://signal-arc-lp.vercel.app/slack-bot.html",
-    urlLabel: "DX詳細ページを見る",
-    accent: "var(--brand)",
-    accentS: "var(--brand-s)",
-    accentL: "var(--brand-l)",
-  },
-  {
-    id: "db-otp",
-    eyebrow: "DX実績 #02",
-    category: "セキュリティ強化 × DB認証刷新",
-    title: "DBログインワンタイムパス化DX",
-    description:
-      "全員で使い回す共有パスワード運用からの脱却。個人単位のワンタイムパスワード発行・失効管理・アクセスログ記録をシステム化し、セキュリティインシデントリスクを排除。コンプライアンス要件への対応を実現。",
-    tags: ["OTP認証", "アクセス管理", "セキュリティDX", "ログ記録"],
-    url: "https://slide-tools.vercel.app/outputs/shared-pw-to-individual-lp/",
-    urlLabel: "DX詳細ページを見る",
-    accent: "var(--teal)",
-    accentS: "var(--teal-s)",
-    accentL: "var(--teal-l)",
-  },
-];
-
 /* ─── Signal Craft（自社SaaS） ───────────────────── */
 const featured = {
   id: "signal-craft",
@@ -52,28 +20,6 @@ const featured = {
 /* ─── その他実績 ──────────────────────────────────── */
 const works = [
   {
-    id: "futuremind-recruit",
-    category: "業務自動化システム",
-    title: "採用業務自動化（医療法人グループ）",
-    description:
-      "HERP・SmartHR・Jobgram・求人媒体6社・Gmail・Google カレンダーをPython/Playwright/Node.js/GASで統合。応募受付から書類選考・面接調整・入社手続きまで、初期11週で本番52機能を立ち上げ、現在は採用の子タスク257件中243件が完了。月平均230件の応募の書類選考を全自動化し、採用オペレーションを実質1名で運用できる規模まで効率化。候補者への連絡2,796件を自動送信、AI判定の応募者には中央値0.2日で結論を返答。採用事務コストを年約250万円削減（試算）。",
-    tags: ["Python", "Playwright", "Slack Bot", "AI書類採点", "7+SaaS統合", "耐障害設計"],
-    status: "client" as const,
-    demoUrl: "",
-    images: [] as string[],
-  },
-  {
-    id: "ga4-report",
-    category: "データ分析 / レポート自動化",
-    title: "GA4月次レポート完全自動化",
-    description:
-      "建築設計事務所向け（月額契約）に、GA4のデータ抽出からファネル分析・帳票・スライド・説明カンペの自動生成・共有ページ配信までを一気通貫で無人化。毎月定刻に自動実行され、担当者の作業ゼロで月次レポートが顧客へ届く常時稼働型の仕組み。Claude Code＋MCP構成。",
-    tags: ["GA4 API", "Python", "Claude Code / MCP", "定時自動実行"],
-    status: "live" as const,
-    demoUrl: "",
-    images: [] as string[],
-  },
-  {
     id: "business-dx-suite",
     category: "業務DX / LINE Bot",
     title: "中小企業向け 業務DX一式",
@@ -82,7 +28,7 @@ const works = [
     tags: ["LINE Bot", "Claude API", "GAS", "業務自動化"],
     status: "live" as const,
     demoUrl: "",
-    images: [] as string[],
+    images: ["/images/sa/svc_enable.webp"],
   },
   {
     id: "gbp-content",
@@ -93,7 +39,7 @@ const works = [
     tags: ["画像生成AI", "PIL合成", "GBP", "コンテンツ自動化"],
     status: "live" as const,
     demoUrl: "",
-    images: [] as string[],
+    images: ["/images/sa/wk_gbp.webp"],
   },
   {
     id: "flipbook",
@@ -154,7 +100,7 @@ const works = [
     tags: ["LINE Bot", "自動見積もり", "業務効率化"],
     status: "live" as const,
     demoUrl: "",
-    images: [] as string[],
+    images: ["/images/sa/wk_estimate.webp"],
   },
   {
     id: "agent-kit",
@@ -166,7 +112,7 @@ const works = [
     status: "live" as const,
     demoUrl: "https://github.com/signal-arc-coder-masashi/agent-kit",
     demoNote: "GitHub で見る",
-    images: [] as string[],
+    images: ["/images/sa/wk_agentkit.webp"],
   },
 ];
 
@@ -184,10 +130,10 @@ export default function Works() {
       style={{
         background: "var(--surface)",
         borderTop: "1px solid var(--brand-l)",
-        padding: "88px 0",
+        padding: "clamp(72px, 9vw, 112px) 0",
       }}
     >
-      <div className="max-w-6xl mx-auto px-6">
+      <div className="sa-wrap">
         <div className="sec-eyebrow">Works</div>
 
         <h2
@@ -200,7 +146,7 @@ export default function Works() {
             marginBottom: "1rem",
           }}
         >
-          制作・開発実績
+          そのほかの制作・開発実績
         </h2>
         <p
           style={{
@@ -213,133 +159,6 @@ export default function Works() {
         >
           現場のボトルネックを起点に設計した、実務で稼働するシステムです。
         </p>
-
-        {/* ── DX Featured 2件 ── */}
-        <div className="grid md:grid-cols-2 gap-6 mb-8">
-          {dxFeatured.map((dx) => (
-            <a
-              key={dx.id}
-              href={dx.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                display: "flex",
-                flexDirection: "column",
-                background: "var(--surface)",
-                border: "1px solid var(--brand-l)",
-                borderRadius: 16,
-                overflow: "hidden",
-                textDecoration: "none",
-                boxShadow: "var(--shadow)",
-                transition: "transform .2s, box-shadow .2s",
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.transform = "translateY(-3px)";
-                e.currentTarget.style.boxShadow = "var(--shadow-lift)";
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.transform = "none";
-                e.currentTarget.style.boxShadow = "var(--shadow)";
-              }}
-            >
-              {/* Top gradient bar */}
-              <div
-                style={{
-                  height: 4,
-                  background: `linear-gradient(90deg, ${dx.accent}, var(--teal))`,
-                }}
-              />
-
-              <div style={{ padding: "28px", flex: 1, display: "flex", flexDirection: "column" }}>
-                {/* Eyebrow */}
-                <div
-                  style={{
-                    fontFamily: "var(--mono)",
-                    fontSize: ".54rem",
-                    letterSpacing: ".22em",
-                    textTransform: "uppercase",
-                    color: dx.accent,
-                    marginBottom: 12,
-                  }}
-                >
-                  {dx.eyebrow}
-                </div>
-
-                <p
-                  style={{
-                    fontSize: ".7rem",
-                    color: "var(--subtle)",
-                    marginBottom: 6,
-                    letterSpacing: ".04em",
-                  }}
-                >
-                  {dx.category}
-                </p>
-
-                <h3
-                  style={{
-                    fontFamily: "var(--jp)",
-                    fontWeight: 900,
-                    fontSize: "1.4rem",
-                    color: "var(--ink)",
-                    marginBottom: 14,
-                    letterSpacing: "-.02em",
-                  }}
-                >
-                  {dx.title}
-                </h3>
-
-                <p
-                  style={{
-                    fontSize: ".84rem",
-                    color: "var(--muted)",
-                    lineHeight: 1.85,
-                    marginBottom: 20,
-                    flex: 1,
-                  }}
-                >
-                  {dx.description}
-                </p>
-
-                <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 20 }}>
-                  {dx.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      style={{
-                        fontFamily: "var(--mono)",
-                        fontSize: ".56rem",
-                        letterSpacing: ".1em",
-                        background: dx.accentS,
-                        color: dx.accent,
-                        border: `1px solid ${dx.accentL}`,
-                        padding: "3px 10px",
-                        borderRadius: 999,
-                      }}
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-
-                <div
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: 6,
-                    fontSize: ".78rem",
-                    fontWeight: 700,
-                    color: dx.accent,
-                  }}
-                >
-                  {dx.urlLabel}
-                  <svg style={{ width: 14, height: 14 }} fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                  </svg>
-                </div>
-              </div>
-            </a>
-          ))}
-        </div>
 
         {/* ── Signal Craft（自社SaaS Featured） ── */}
         <a

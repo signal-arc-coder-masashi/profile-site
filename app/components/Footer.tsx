@@ -2,7 +2,7 @@ export default function Footer({ showRecruitLink = true }: { showRecruitLink?: b
   return (
     <footer style={{ background: "var(--ink)", padding: "40px 0 52px" }}>
       {showRecruitLink && (
-        <div className="max-w-6xl mx-auto px-6 mb-6 flex justify-center">
+        <div className="sa-wrap mb-6 flex justify-center">
           <a
             href="/recruit"
             style={{
@@ -21,7 +21,7 @@ export default function Footer({ showRecruitLink = true }: { showRecruitLink?: b
           </a>
         </div>
       )}
-      <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div className="sa-wrap flex flex-col md:flex-row items-center justify-between gap-4">
         <p
           style={{
             fontFamily: "var(--display)",

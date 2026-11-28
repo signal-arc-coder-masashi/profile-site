@@ -34,10 +34,10 @@ export default function Strengths() {
       style={{
         background: "var(--bg-1)",
         borderTop: "1px solid var(--brand-l)",
-        padding: "88px 0",
+        padding: "clamp(72px, 9vw, 112px) 0",
       }}
     >
-      <div className="max-w-6xl mx-auto px-6">
+      <div className="sa-wrap">
         <div className="sec-eyebrow">Strengths</div>
 
         <h2
@@ -50,7 +50,7 @@ export default function Strengths() {
             marginBottom: "1rem",
           }}
         >
-          私が提供できる、3つの強み。
+          私が提供できる、4つの強み。
         </h2>
         <p
           style={{
@@ -74,6 +74,8 @@ export default function Strengths() {
                 paddingTop: 0,
                 overflow: "hidden",
                 position: "relative",
+                display: "flex",
+                flexDirection: "column",
               }}
             >
               {/* Top gradient bar */}
@@ -127,7 +129,7 @@ export default function Strengths() {
                 {s.body}
               </p>
 
-              <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: "auto" }}>
                 {s.tags.map((tag) => (
                   <span
                     key={tag}

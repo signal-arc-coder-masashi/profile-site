@@ -43,7 +43,7 @@ export default function Contact() {
         }}
       />
 
-      <div className="max-w-6xl mx-auto px-6" style={{ position: "relative" }}>
+      <div className="sa-wrap" style={{ position: "relative" }}>
         <div
           className="sec-eyebrow"
           style={{ color: "rgba(255,255,255,.7)", marginBottom: 16 }}
