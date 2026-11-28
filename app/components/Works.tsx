@@ -56,7 +56,7 @@ const works = [
     category: "業務自動化システム",
     title: "採用業務自動化（医療法人グループ）",
     description:
-      "HERP・SmartHR・Jobgram・求人媒体6社・Gmail・Google カレンダーをPython/Playwright/Node.js/GASで統合。応募受付から書類選考・面接調整・入社手続きまで、本番52機能を11週で構築。月平均230件の応募の書類選考を全自動化し、採用オペレーションを実質1名で運用できる規模まで効率化。採用事務コストを年約250万円削減。",
+      "HERP・SmartHR・Jobgram・求人媒体6社・Gmail・Google カレンダーをPython/Playwright/Node.js/GASで統合。応募受付から書類選考・面接調整・入社手続きまで、初期11週で本番52機能を立ち上げ、現在は採用の子タスク257件中243件が完了。月平均230件の応募の書類選考を全自動化し、採用オペレーションを実質1名で運用できる規模まで効率化。候補者への連絡2,796件を自動送信、AI判定の応募者には中央値0.2日で結論を返答。採用事務コストを年約250万円削減（試算）。",
     tags: ["Python", "Playwright", "Slack Bot", "AI書類採点", "7+SaaS統合", "耐障害設計"],
     status: "client" as const,
     demoUrl: "",

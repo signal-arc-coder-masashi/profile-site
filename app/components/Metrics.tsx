@@ -3,10 +3,10 @@
 /* ── 実績サマリー（数字帯）─────────────────────────
    Signal Arc LP と数値を統一し、成果の「規模」を第一印象で示す。 */
 const metrics = [
-  { value: "52", unit: "機能", label: "採用業務を本番稼働（11週）" },
+  { value: "123", unit: "リポジトリ", label: "約7か月で構築（GitHub実測）" },
+  { value: "1.2", unit: "万件", label: "自動テスト（本体約34万行）" },
   { value: "230", unit: "件/月", label: "書類選考を全自動化" },
-  { value: "250", unit: "万円/年", label: "採用事務コスト削減" },
-  { value: "1", unit: "名", label: "実質1名で採用運用" },
+  { value: "250", unit: "万円/年", label: "採用事務コスト削減（試算）" },
   { value: "15", unit: "年", label: "会社経営（代表取締役）" },
   { value: "4", unit: "業種+", label: "横断の自動化実績" },
 ];
