@@ -4,6 +4,7 @@ import Metrics from "./components/Metrics";
 import About from "./components/About";
 import Strengths from "./components/Strengths";
 import FeaturedCases from "./components/FeaturedCases";
+import DomainMap from "./components/DomainMap";
 import Works from "./components/Works";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -18,6 +19,7 @@ export default function Home() {
         <Metrics />
         <About />
         <FeaturedCases />
+        <DomainMap />
         <Strengths />
         <Works />
         <Contact />

@@ -11,6 +11,11 @@
 
 ## 変更履歴
 
+### 2026-11-29（6領域の実績を追加）
+- **変更ファイル**: `app/components/DomainMap.tsx`（新規）, `app/page.tsx`, `app/globals.css`, `app/recruit/page.tsx`
+- **内容**: 医療法人グループでの取り組みを、社内GitHubの稼働中リポジトリから「採用・労務/人事・データ基盤・現場の運用・組織のAI活用・運用の基盤」の6領域に整理して掲載。会社名・院名・個人名・特定できるSaaS名は出さない。カード内の段はsubgridでそろえた。
+- **理由**: 採用以外の構築実績がサイトに反映されていなかったため
+
 ### 2026-11-29（デザイン刷新）
 - **変更ファイル**: `app/globals.css`, `app/page.tsx`, `app/components/Hero.tsx`, `app/components/Metrics.tsx`, `app/components/FeaturedCases.tsx`（新規）, `app/components/PhraseBreak.tsx`（新規）, `app/components/Works.tsx`, `app/components/Strengths.tsx`, `public/images/sa/*`, `DESIGN_SPEC.md`
 - **内容**: TCDテーマDEMO（VALUE/Beyond）の構造原則を参考に、1120px・12カラム・縦112pxのリズムへ統一。ヒーロー右に生成画像、下端に数値カードを重ねる形へ。主要事例4件を左右交互ブロック（実物スクショ＋課題/施策/成果）で新設し、一覧の重複を整理。暗い数値帯を廃止。文節改行エンジンを全体適用。実績カードに生成サムネを追加し行の高さをそろえた。

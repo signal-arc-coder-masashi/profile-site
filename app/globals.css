@@ -162,6 +162,21 @@ h1, h2, h3 { text-wrap: balance; }
 @media (max-width: 899px) { .sa-sec { padding: 72px 0; } .sa-zig + .sa-zig { margin-top: 64px; } }
 @media (max-width: 640px) { .sa-wrap { padding-inline: 20px; } }
 
+/* 6領域カード（subgridで段をそろえる） */
+.sa-domains { display: grid; grid-template-columns: 1fr; gap: 24px; margin-top: 56px; }
+.sa-domain { background: var(--surface); border: 1px solid var(--brand-l); border-radius: 16px; padding: 28px; box-shadow: var(--shadow);
+             display: grid; grid-template-rows: subgrid; grid-row: span 4; row-gap: 0; position: relative; overflow: hidden; }
+.sa-domain::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: linear-gradient(90deg, var(--brand), var(--teal)); }
+.sa-domain .hd { display: flex; align-items: baseline; gap: 10px; }
+.sa-domain .no { font-family: var(--mono); font-size: 1.6rem; color: var(--brand-l); line-height: 1; }
+.sa-domain .en { font-family: var(--mono); font-size: .6rem; letter-spacing: .2em; text-transform: uppercase; color: var(--brand); }
+.sa-domain h3 { font-weight: 900; font-size: 1.2rem; color: var(--ink); margin-top: 14px; }
+.sa-domain ul { margin-top: 14px; display: grid; gap: 10px; align-content: start; }
+.sa-domain li { font-size: .86rem; line-height: 1.75; color: var(--ink-s); padding-left: 16px; position: relative; }
+.sa-domain li::before { content: ""; position: absolute; left: 0; top: .72em; width: 6px; height: 6px; border-radius: 50%; background: var(--teal); }
+.sa-domain .ft { margin-top: 18px; padding-top: 14px; border-top: 1px dashed var(--brand-l); font-size: .8rem; font-weight: 700; color: var(--brand-d); }
+@media (min-width: 640px) { .sa-domains { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (min-width: 1000px) { .sa-domains { grid-template-columns: repeat(3, minmax(0,1fr)); } }
 .sa-float { left: 12px; }
 @media (min-width: 900px) { .sa-float { left: -20px; } }
 }
