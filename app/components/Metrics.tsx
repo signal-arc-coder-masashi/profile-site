@@ -2,8 +2,8 @@
    Signal Arc LP・職務経歴書マスターと数値を統一（DESIGN_SPEC.md §3）。
    数字は大きく・単位は小さく・出典は mono。暗い帯は使わない。 */
 const metrics = [
-  { value: "123", unit: "リポジトリ", label: "業務システム・LP", src: "約7か月・GitHub実測" },
-  { value: "1.2", unit: "万件", label: "自動テスト", src: "本体コード約34万行" },
+  { value: "152", unit: "リポジトリ", label: "業務システム・自社SaaS", src: "GitHub全体・2025年5月〜" },
+  { value: "1.2", unit: "万件", label: "自動テスト", src: "本体コード約42万行" },
   { value: "230", unit: "件/月", label: "書類選考を全自動化", src: "実質1名で運用" },
   { value: "250", unit: "万円/年", label: "採用事務コスト削減", src: "保守的な試算" },
 ];

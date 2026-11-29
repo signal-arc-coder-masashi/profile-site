@@ -143,7 +143,7 @@ export default function RecruitPage() {
               {[
                 { num: "01", label: "AI-native開発", sub: "Claude Code・生成AI設計・RAG構築" },
                 { num: "02", label: "SaaS開発・運用", sub: "Next.js / Supabase / Stripe / Vercel" },
-                { num: "03", label: "業務自動化設計", sub: "7+ SaaS統合 / Slack Bot / 123リポジトリ・テスト1.2万件" },
+                { num: "03", label: "業務自動化設計", sub: "7+ SaaS統合 / Slack Bot / GitHub全体152リポジトリ・テスト1.2万件" },
                 { num: "04", label: "現場ヒアリング力", sub: "300人超の経営者との対話経験" },
               ].map((item) => (
                 <div
