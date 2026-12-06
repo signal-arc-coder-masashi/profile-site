@@ -2,8 +2,8 @@ import Header from "../components/Header";
 import Works from "../components/Works";
 import Footer from "../components/Footer";
 
-const RESUME_PDF = "https://drive.google.com/file/d/1r_qvcfqFZiPID-Kiak3AMLu4wyO_VHFM/view?usp=drivesdk";
-const RIREKISHO_PDF = "https://drive.google.com/file/d/1zHkt97h-fYoIWAjEG4wL6YlhHKT3P7O6/view?usp=drivesdk";
+// 公開用の職務経歴書PDF（住所・電話番号なし・2026-12-07版）。履歴書は個人情報を含むため公開しない。
+const RESUME_PDF = "https://drive.google.com/file/d/1LqHDTVaLzQ2JXyisr5oxIZ1hFin4lmS2/view";
 
 const skills = [
   {
@@ -357,9 +357,7 @@ export default function RecruitPage() {
               </a>
 
               <a
-                href={RIREKISHO_PDF}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#contact"
                 className="group flex items-center gap-6 bg-white border border-slate-200 rounded-xl px-8 py-7 shadow-sm hover:shadow-md transition-shadow"
               >
                 <div className="w-12 h-12 rounded-lg bg-slate-100 flex items-center justify-center shrink-0">
@@ -369,7 +367,7 @@ export default function RecruitPage() {
                 </div>
                 <div className="flex-1">
                   <p className="text-slate-900 font-bold text-base mb-1">履歴書</p>
-                  <p className="text-slate-400 text-sm">岸野昌史 — 最新版（PDF）</p>
+                  <p className="text-slate-400 text-sm">個人情報を含むため、ご依頼時にお送りします（お問い合わせへ）</p>
                 </div>
                 <svg className="w-5 h-5 text-slate-400 group-hover:text-slate-600 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3M3 17V7a2 2 0 012-2h6l2 2h6a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
