@@ -2,7 +2,7 @@ import Header from "../components/Header";
 import Works from "../components/Works";
 import Footer from "../components/Footer";
 
-// 公開用の職務経歴書PDF（住所・電話番号なし・2026-12-07版）。履歴書は個人情報を含むため公開しない。
+// 公開用の職務経歴書PDF（住所・電話番号なし・2026-12-13版。マスターをPDFで書き出し、同じファイルの新しい版として上げ直す）。履歴書は個人情報を含むため公開しない。
 const RESUME_PDF = "https://drive.google.com/file/d/1LqHDTVaLzQ2JXyisr5oxIZ1hFin4lmS2/view";
 
 const skills = [
